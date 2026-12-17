@@ -1,6 +1,6 @@
-<div align="center">
+ <div align="center">
 
-<img src="assets/banner.png" width="100%" alt="AirFlow"/>
+<img src="icon.png" width="180" alt="AirFlow Logo"/>
 
 # AIRFLOW
 
@@ -8,16 +8,16 @@
 
 A next-generation music experience for Minecraft.
 
+**Beautiful playback · Synchronized lyrics · Immersive interface**
+
 <br/>
 
-<img src="https://img.shields.io/badge/MINECRAFT-1.21.11-7B61FF?style=for-the-badge&logo=minecraft&logoColor=white"/>
-<img src="https://img.shields.io/badge/FABRIC-READY-00C9A7?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/EDITION-PROPRIETARY-FF4D9D?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-FFB347?style=for-the-badge"/>
+![Minecraft](https://img.shields.io/badge/MINECRAFT-1.21.11-7B61FF?style=for-the-badge&logo=minecraft&logoColor=white)
+![Fabric](https://img.shields.io/badge/MOD_LOADER-FABRIC-00C9A7?style=for-the-badge)
+![License](https://img.shields.io/badge/LICENSE-PROPRIETARY-FF4D9D?style=for-the-badge)
+![Status](https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-FFB347?style=for-the-badge)
 
-<br/><br/>
-
-[ DOWNLOAD AIRFLOW ](../../releases)　 |　 [ CHANGELOG ](CHANGELOG.md)　 |　 [ DOCUMENTATION ](docs/)
+[DOWNLOAD](../../releases) · [CHANGELOG](CHANGELOG.md) · [DOCUMENTATION](docs/)
 
 </div>
 
@@ -25,9 +25,9 @@ A next-generation music experience for Minecraft.
 
 <div align="center">
 
-# A DIFFERENT KIND OF MUSIC EXPERIENCE
+## EXPERIENCE MUSIC DIFFERENTLY
 
-*Designed to make every moment in Minecraft feel more alive.*
+A carefully crafted music experience that brings playback, lyrics, and immersive visuals directly into Minecraft.
 
 </div>
 
@@ -37,20 +37,32 @@ A next-generation music experience for Minecraft.
 <tr>
 <td width="50%" align="center">
 
-<img src="assets/main-screen.png" width="100%"/>
-
 ### MUSIC PLAYER
 
-A refined music interface with playback controls, album artwork and queue management.
+A refined interface for playback, album artwork and music controls.
 
 </td>
 <td width="50%" align="center">
 
-<img src="assets/dynamic-island.png" width="100%"/>
-
 ### DYNAMIC ISLAND
 
-An interactive music island with expandable controls and a distinctive visual identity.
+An interactive music interface with expandable controls.
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+
+### FLYING LYRICS
+
+Lyrics floating naturally throughout the Minecraft world.
+
+</td>
+<td width="50%" align="center">
+
+### FROSTED GLASS
+
+Translucent surfaces, background blur and visual depth.
 
 </td>
 </tr>
@@ -58,76 +70,23 @@ An interactive music island with expandable controls and a distinctive visual id
 
 ## FEATURES
 
-<table>
-<tr>
-<td width="33%" align="center">
+| Feature | Description |
+|:--|:--|
+| Music Player | Music playback inside Minecraft |
+| Dynamic Island | Interactive expandable interface |
+| BetterLyrics | Synchronized lyrics |
+| Flying Lyrics | World-space floating lyrics |
+| Album Artwork | Dynamic cover integration |
+| Volume HUD | Interactive volume controls |
+| Frosted Glass | GPU-accelerated background blur |
 
-### 01
-
-**MUSIC PLAYER**
-
-Music playback directly inside Minecraft.
-
-</td>
-<td width="33%" align="center">
-
-### 02
-
-**BETTERLYRICS**
-
-Synchronized lyrics with advanced timing.
-
-</td>
-<td width="33%" align="center">
-
-### 03
-
-**FLYING LYRICS**
-
-Lyrics appearing naturally in the game world.
-
-</td>
-</tr>
-<tr>
-<td width="33%" align="center">
-
-### 04
-
-**DYNAMIC ISLAND**
-
-An interactive and expandable interface.
-
-</td>
-<td width="33%" align="center">
-
-### 05
-
-**DYNAMIC VOLUME**
-
-Album-color-inspired volume controls.
-
-</td>
-<td width="33%" align="center">
-
-### 06
-
-**FROSTED GLASS**
-
-Translucency, blur and layered visual depth.
-
-</td>
-</tr>
-</table>
-
----
-
-## BUILT FOR
+## COMPATIBILITY
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/MINECRAFT-1.21.11-7B61FF?style=flat-square"/>
-<img src="https://img.shields.io/badge/FABRIC-LOADER-00C9A7?style=flat-square"/>
-<img src="https://img.shields.io/badge/JAVA-21%2B-FF9B54?style=flat-square"/>
+![Minecraft](https://img.shields.io/badge/Minecraft-1.21.11-7B61FF?style=flat-square)
+![Fabric](https://img.shields.io/badge/Fabric-Loader-00C9A7?style=flat-square)
+![Java](https://img.shields.io/badge/Java-21%2B-FF9B54?style=flat-square)
 
 </div>
 
@@ -135,14 +94,24 @@ Translucency, blur and layered visual depth.
 
 1. Download the latest release.
 2. Install Fabric Loader for Minecraft 1.21.11.
-3. Place the AirFlow JAR inside your `mods` folder.
-4. Launch Minecraft and enjoy.
+3. Place the AirFlow JAR into your `mods` folder.
+4. Launch Minecraft.
 
-## DEVELOPMENT
+## DOWNLOAD AIRFLOW
 
 <div align="center">
 
-| COMPONENT | STATUS |
+### READY TO EXPERIENCE AIRFLOW?
+
+Get the latest available release.
+
+[![Download](https://img.shields.io/badge/DOWNLOAD_AIRFLOW-8B5CF6?style=for-the-badge&labelColor=17152B)](../../releases)
+
+</div>
+
+## DEVELOPMENT ROADMAP
+
+| Component | Status |
 |:--|:--:|
 | Music Player | Implemented |
 | Dynamic Island | Implemented |
@@ -153,35 +122,22 @@ Translucency, blur and layered visual depth.
 | UI Refinements | Ongoing |
 | Performance Optimization | Ongoing |
 
-</div>
+## LICENSE
 
-## DOWNLOAD
+**AirFlow is proprietary software. All rights reserved.**
 
-<div align="center">
-
-# READY TO EXPERIENCE AIRFLOW?
-
-Get the latest available build.
-
-<a href="../../releases">
-
-<img src="https://img.shields.io/badge/GET_AIRFLOW-DOWNLOAD_NOW-8B5CF6?style=for-the-badge&labelColor=17152B"/>
-
-</a>
-
-</div>
+See [LICENSE](LICENSE) for details. Third-party components retain their respective licenses.
 
 ---
 
 <div align="center">
 
-<img src="assets/banner.png" width="65%" alt="AirFlow"/>
+<img src="icon.png" width="72" alt="AirFlow"/>
 
-### AIRFLOW
+# AIRFLOW
 
 **LET THE MUSIC FLOW.**
 
-<sub>Crafted for a more immersive Minecraft experience.</sub>
+<sub>A new way to experience music in Minecraft.</sub>
 
 </div>
-
